@@ -23,7 +23,7 @@ It’s built for DeFi airdrop farming and supports **multiple wallets**, **proxi
 ```bash
 sudo apt update && sudo apt upgrade -y
 sudo apt install nodejs npm git -y
-````
+```
 
 Check version:
 
@@ -37,7 +37,7 @@ npm -v
 ### ✅ Step 2: Clone the Bot Repository
 
 ```bash
-git clone https://github.com/DalleDai/Merak-Testnet-Auto-Bot.git
+git clone https://github.com/DalleDaiHQ/Merak-Testnet-Auto-Bot.git
 cd Merak-Testnet-Auto-Bot
 ```
 
@@ -167,7 +167,7 @@ MIT License – Feel free to fork & improve. Just give credit!
 
 ## 📣 Credits
 
-Built by [[@cryptodai3](https://t.me/YetiDAO/43)] – Join the farming fam on Telegram!
+Built by [@dalle_dai](https://t.me/dalle_dai) – Join the farming fam on Telegram!
 Let’s earn smarter, not harder 🚀
 
 ```
